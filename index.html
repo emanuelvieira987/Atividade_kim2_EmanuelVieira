@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista - Estruturas Condicionais</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; max-width: 900px; margin: auto; }
+        button { padding: 10px 20px; font-size: 15px; cursor: pointer; margin-top: 10px; }
+        input, select { padding: 7px; font-size: 15px; margin-top: 5px; display: block; }
+        .questao { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; border-radius: 8px; }
+        h1 { text-align: center; }
+    </style>
+</head>
+<body>
+
+    <h1>Atividade Prática – Condicionais</h1>
+
+    <!-- QUESTÃO 1 -->
+    <div class="questao">
+        <h2>Questão 1: A + B é menor que C?</h2>
+        <input type="number" id="q1_a" placeholder="Valor A">
+        <input type="number" id="q1_b" placeholder="Valor B">
+        <input type="number" id="q1_c" placeholder="Valor C">
+        <button onclick="q1()">Verificar</button>
+        <p id="q1_result"></p>
+    </div>
+
+    <!-- QUESTÃO 2 -->
+    <div class="questao">
+        <h2>Questão 2: Par ou Ímpar</h2>
+        <input type="number" id="q2_num" placeholder="Digite um número">
+        <button onclick="q2()">Verificar</button>
+        <p id="q2_result"></p>
+    </div>
+
+    <!-- QUESTÃO 3 -->
+    <div class="questao">
+        <h2>Questão 3: Somar se iguais, multiplicar se diferentes</h2>
+        <input type="number" id="q3_a" placeholder="Valor A">
+        <input type="number" id="q3_b" placeholder="Valor B">
+        <button onclick="q3()">Calcular</button>
+        <p id="q3_result"></p>
+    </div>
+
+    <!-- QUESTÃO 4 -->
+    <div class="questao">
+        <h2>Questão 4: Dobro se positivo, triplo se negativo</h2>
+        <input type="number" id="q4_n" placeholder="Digite um número">
+        <button onclick="q4()">Calcular</button>
+        <p id="q4_result"></p>
+    </div>
+
+    <!-- QUESTÃO 5 -->
+    <div class="questao">
+        <h2>Questão 5: Somar 5 se par, somar 8 se ímpar</h2>
+        <input type="number" id="q5_n" placeholder="Digite um número">
+        <button onclick="q5()">Calcular</button>
+        <p id="q5_result"></p>
+    </div>
+
+    <!-- QUESTÃO 6 -->
+    <div class="questao">
+        <h2>Questão 6: Peso Ideal</h2>
+        <input type="number" id="q6_altura" placeholder="Altura em metros (ex: 1.75)">
+        <select id="q6_sexo">
+            <option value="M">Homem</option>
+            <option value="F">Mulher</option>
+        </select>
+        <button onclick="q6()">Calcular</button>
+        <p id="q6_result"></p>
+    </div>
+
+    <!-- QUESTÃO 7 -->
+    <div class="questao">
+        <h2>Questão 7: IMC e Condição</h2>
+        <input type="number" id="q7_peso" placeholder="Peso (kg)">
+        <input type="number" id="q7_altura" placeholder="Altura em metros (ex: 1.70)">
+        <button onclick="q7()">Calcular IMC</button>
+        <p id="q7_result"></p>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>
